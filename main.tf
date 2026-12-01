@@ -3,9 +3,9 @@ provider "aws" {
 }
 
 module "vpc" {
-  source      = "./modules/vpc"
-  name        = "acme-${var.environment}"
-  cidr_block  = var.vpc_cidr
+  source     = "./modules/vpc"
+  name       = "acme-${var.environment}"
+  cidr_block = var.vpc_cidr
 }
 
 resource "aws_s3_bucket" "artifacts" {
